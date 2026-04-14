@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Descargador</title>
+</head>
+
+<body style="background:black;color:white;font-family:monospace;text-align:center;padding-top:80px;">
+
+<h2>morita descargar Android último version</h2>
+
+<button onclick="descargar()">
+  Descargar
+</button>
+
+<script>
+function descargar() {
+  const contenido = "Morita de Morita de Morita de Morita";
+
+  const blob = new Blob([contenido], { type: "text/plain" });
+
+  const link = document.createElement("a");
+  link.href = URL.createObjectURL(blob);
+  link.download = "paquetedetextura.morita.pi.mo";
+
+  document.body.appendChild(link);
+  link.click();
+  document.body.removeChild(link);
+}
+</script>
+
+</body>
+</html>
